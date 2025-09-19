@@ -1,0 +1,5 @@
+1-icono genericos por defecto del tema
+*2-color del dasboard
+3-sub menus habietos sin efectos
+*4-dashboard 25% sidebar y 75% dasboard
+5-estilizar el login
